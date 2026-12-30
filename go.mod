@@ -6,7 +6,7 @@ require (
 	charm.land/bubbles/v2 v2.2.2
 	charm.land/bubbletea/v2 v2.4.2
 	charm.land/huh/v2 v2.0.3
-	github.com/miekg/dns v1.1.74
+	github.com/miekg/dns v1.1.75
 	golang.org/x/sys v0.51.0
 )
 
